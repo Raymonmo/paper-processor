@@ -1,0 +1,26 @@
+{
+  "name": "paper-processor",
+  "version": "1.0.0",
+  "description": "CLI tool for processing academic papers: extract text from PDFs, generate reading guide and translation templates for Claude Code",
+  "main": "src/index.js",
+  "bin": {
+    "paper-proc": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node bin/cli.js --help"
+  },
+  "keywords": [
+    "pdf",
+    "academic",
+    "paper",
+    "translation",
+    "reading-guide",
+    "claude-code"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "pdfjs-dist": "^4.0.0"
+  }
+}
